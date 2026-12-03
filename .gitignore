@@ -60,9 +60,10 @@ compile_commands.json
 # vcpkg
 vcpkg_installed/
 
-# debug information files
+# debug information files 
 *.dwo
 
 # test output & cache
 Testing/
 .cache/
+docs/KEMPER PROFILER MIDI Parameter Documentation 14.2.pdf
